@@ -53,7 +53,7 @@
 .next-battle-event {
   display: grid;
   grid-template-columns: 46% minmax(0, 1fr);
-  min-height: 690px;
+  /* min-height: 690px; */
   border: 2px solid var(--color-dark-gray);
 }
 
@@ -137,9 +137,13 @@
 }
 
 /* TABLET */
-@media (max-width: 1024px) {
+@media (max-width: 1199px) {
   .next-battle {
     min-height: auto;
+  }
+
+  .next-battle-intro {
+    align-items: center;
   }
 
   .next-battle-container {
@@ -150,10 +154,12 @@
 
   .next-battle-title {
     font-size: clamp(64px, 9vw, 110px);
+    text-align: center;
   }
 
   .next-battle-description {
     max-width: 700px;
+    text-align: center;
   }
 
   .next-battle-event {

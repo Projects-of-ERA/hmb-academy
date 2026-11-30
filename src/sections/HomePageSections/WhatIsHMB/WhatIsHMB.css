@@ -40,7 +40,7 @@
   text-align: center;
   text-transform: uppercase;
   white-space: nowrap;
-  margin-right: 36rem;
+  margin-right: 32%;
 }
 
 .what-is-hmb-title span {
@@ -56,7 +56,7 @@
   font-size: 24px;
   font-weight: 400;
   line-height: 1.4;
-  margin-left: 26rem;
+  margin-left: 23%;
 }
 
 /* CARDS GRID */
@@ -357,6 +357,12 @@
   transition: opacity 0.35s ease;
 }
 
+@media (max-width: 1536px) {
+  .what-is-hmb-description {
+    margin-left: 33%;
+  }
+}
+
 /* TABLET */
 @media (max-width: 1199px) {
   .what-is-hmb-container {
@@ -371,10 +377,14 @@
 
   .what-is-hmb-title {
     font-size: clamp(42px, 5vw, 65px);
+    margin-right: 0;
   }
 
   .what-is-hmb-description {
     font-size: 18px;
+    margin-left: 0;
+    max-width: 950px;
+    text-align: center;
   }
 
   .what-is-hmb-card,
@@ -384,7 +394,7 @@
 
   .what-is-hmb-card-title {
     padding: 12px 16px;
-    font-size: 26px;
+    font-size: 22px;
   }
 
   .what-is-hmb-card-body {

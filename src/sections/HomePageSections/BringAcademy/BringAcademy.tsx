@@ -19,11 +19,11 @@ export function BringAcademy() {
         </div>
 
         <h2 className="bring-academy-title">
-          <span className="bring-academy-outline">Bring</span>
-          <span>HMB</span>
-          <span>Academies</span>
-          <span>To Your</span>
-          <span>City</span>
+          <span className="bring-academy-outline">Bring </span>
+          <span>HMB </span>
+          <span>Academies </span>
+          <span>To Your </span>
+          <span>City </span>
         </h2>
 
         <div className="bring-academy-content">

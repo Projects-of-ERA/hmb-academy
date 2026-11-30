@@ -85,7 +85,7 @@
   margin-right: calc(var(--step-cut) * -1);
   padding-right: calc(var(--step-cut) + 30px);
 
-  background-color: var(--color-white);
+  background: transparent;
 
   clip-path: polygon(
     0 0,
@@ -96,16 +96,16 @@
   );
 }
 
-/* FIRST STEP INNER BACKGROUND */
+/* FIRST STEP BORDER */
 .first-fight-step:first-child::before {
   content: '';
   position: absolute;
-  inset: 2px;
+  inset: 0;
   z-index: 0;
+  pointer-events: none;
 
-  background-image: url('/images/HomePage/first-fight/background.webp');
-  background-position: center;
-  background-size: cover;
+  padding: 2px;
+  background: var(--color-white);
 
   clip-path: polygon(
     0 0,
@@ -114,6 +114,18 @@
     calc(100% - var(--step-cut)) 100%,
     0 100%
   );
+
+  -webkit-mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+
+  -webkit-mask-composite: xor;
+
+  mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+
+  mask-composite: exclude;
 }
 
 /* SECOND STEP */
@@ -196,7 +208,7 @@
   justify-content: center;
   align-self: center;
   gap: 20px;
-  width: 580px;
+  width: 586px;
   max-width: 100%;
   min-height: 80px;
   margin-top: 80px;
@@ -207,7 +219,7 @@
   font-size: 24px;
   font-weight: 500;
   line-height: 28px;
-  letter-spacing: 0.04em;
+  letter-spacing: 10%;
   transition: background-color 0.3s ease;
 }
 
@@ -230,6 +242,23 @@
   .first-fight-step {
     padding: 35px 35px;
     gap: 20px;
+  }
+}
+
+@media (max-width: 1199px) {
+  .first-fight-title {
+    margin-right: 0;
+  }
+
+  .first-fight-description {
+    margin-left: 0;
+    text-align: center;
+  }
+
+  .first-fight-button {
+    min-height: auto;
+    font-size: 20px;
+    width: 460px;
   }
 }
 
