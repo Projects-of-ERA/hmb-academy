@@ -515,8 +515,8 @@
   }
 
   .what-is-hmb-title {
-    font-size: clamp(36px, 8vw, 56px);
-    text-align: left;
+    font-size: clamp(36px, 6.5vw, 52px);
+    text-align: center;
     white-space: normal;
   }
 
@@ -551,5 +551,11 @@
 
   .what-is-hmb-card-link {
     font-size: 18px;
+  }
+}
+
+@media (max-width: 640px) {
+  .what-is-hmb-title {
+    font-size: clamp(28px, 7.5vw, 30px);
   }
 }
