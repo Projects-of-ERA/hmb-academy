@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { CardBackground } from './CardBackground';
 
 import './WhatIsHMB.css';
 
@@ -7,7 +8,9 @@ const cards = [
     id: 'buhurt',
     title: 'Buhurt:',
     subtitle: 'last team standing',
-    image: '/images/HomePage/what-is-hmb/buhurt.webp',
+    image: '/images/HomePage/what-is-hmb/posters/buhurt-poster.webp',
+    video: '/images/HomePage/what-is-hmb/loop/buhurt',
+    startTime: 0,
     description:
       'Buhurt is a team battle won by elimination. Your goal is to bring every opponent to the ground with strikes or grappling. The team that still has fighters on their feet wins.',
     details: [
@@ -32,7 +35,9 @@ const cards = [
     id: 'duels',
     title: 'Duels:',
     subtitle: 'one on one, steel on steel',
-    image: '/images/HomePage/what-is-hmb/duels.webp',
+    image: '/images/HomePage/what-is-hmb/posters/duels-poster.webp',
+    video: '/images/HomePage/what-is-hmb/loop/duels',
+    startTime: 2.75,
     description: 'Duels are fought with different weapons:',
     italicDescription: 'sword and shield, sword and buckler, longsword and poleaxe.',
     additionalDescription:
@@ -45,7 +50,9 @@ const cards = [
     id: 'professional-fights',
     title: 'Professional Fights:',
     subtitle: 'MMA in armour',
-    image: '/images/HomePage/what-is-hmb/professional-fights.webp',
+    image: '/images/HomePage/what-is-hmb/posters/pro-fights-poster.webp',
+    video: '/images/HomePage/what-is-hmb/loop/pro-fights',
+    startTime: 3.55,
     description: 'Pro fights stand apart. The full arsenal is allowed:',
     italicDescription: 'weapon strikes, punches, kicks, throws, even ground and pound.',
     descriptionEnd: 'If you want everything a fight can be, this is it.',
@@ -88,10 +95,11 @@ export function WhatIsHMB() {
                   <h3 className="what-is-hmb-card-title">{card.title}</h3>
 
                   <div className="what-is-hmb-card-main">
-                    <div
-                      className="what-is-hmb-card-background"
-                      style={{ backgroundImage: `url(${card.image})` }}
-                      aria-hidden="true"
+                    <CardBackground
+                      image={card.image}
+                      video={card.video}
+                      isActive={isActive}
+                      startTime={card.startTime}
                     />
 
                     <div className="what-is-hmb-card-overlay" aria-hidden="true" />

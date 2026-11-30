@@ -357,6 +357,18 @@
   transition: opacity 0.35s ease;
 }
 
+/* CARD VIDEO */
+.what-is-hmb-card-video {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  pointer-events: none;
+}
+
 @media (max-width: 1536px) {
   .what-is-hmb-description {
     margin-left: 33%;
