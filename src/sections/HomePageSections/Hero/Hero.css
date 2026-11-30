@@ -95,13 +95,6 @@
   .hero-title {
     font-size: clamp(58px, 7vw, 90px);
   }
-
-  .hero-button {
-    width: 480px;
-    min-height: 72px;
-    font-size: 20px;
-    line-height: 26px;
-  }
 }
 
 /* MOBILE */
