@@ -1,3 +1,5 @@
+import { motion } from 'motion/react';
+
 import './WhyJoin.css';
 
 const benefits = [
@@ -27,6 +29,30 @@ const benefits = [
   },
 ];
 
+// const listVariants = {
+//   hidden: {},
+//   visible: {
+//     transition: {
+//       staggerChildren: 0.2,
+//     },
+//   },
+// };
+
+// const itemVariants = {
+//   hidden: {
+//     opacity: 0,
+//     x: 80,
+//   },
+//   visible: {
+//     opacity: 1,
+//     x: 0,
+//     transition: {
+//       duration: 0.8,
+//       ease: [0.22, 1, 0.36, 1] as const,
+//     },
+//   },
+// };
+
 export function WhyJoin() {
   return (
     <section className="why-join" id="why-join">
@@ -36,18 +62,27 @@ export function WhyJoin() {
         </h2>
 
         <div className="why-join-list">
-          {benefits.map((benefit) => (
-            <div className="why-join-item" key={benefit.number}>
+          {benefits.map((benefit, index) => (
+            <motion.div
+              className="why-join-item"
+              key={benefit.number}
+              initial={{ opacity: 0, x: 180 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true, amount: 0.7 }}
+              transition={{
+                duration: 1.8,
+                delay: Math.min(index * 0.2, 0.8),
+                ease: [0.22, 1, 0.36, 1],
+              }}>
               <span className="why-join-number" aria-hidden="true">
                 {benefit.number}
               </span>
 
               <div className="why-join-content">
                 <h3 className="why-join-item-title">{benefit.title}</h3>
-
                 <p className="why-join-description">{benefit.description}</p>
               </div>
-            </div>
+            </motion.div>
           ))}
         </div>
       </div>

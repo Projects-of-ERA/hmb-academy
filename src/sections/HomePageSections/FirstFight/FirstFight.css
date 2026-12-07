@@ -50,7 +50,7 @@
 .first-fight-description {
   max-width: 870px;
   font-family: var(--font-primary);
-  font-size: 24px;
+  font-size: clamp(18px, 1.25vw, 24px);
   font-weight: 400;
   line-height: 1.4;
   margin-left: 33rem;
@@ -186,7 +186,7 @@
 
 .first-fight-step-title {
   font-family: var(--font-heading);
-  font-size: clamp(24px, 2.1vw, 42px);
+  font-size: clamp(24px, 1.8vw, 42px);
   font-weight: 700;
   line-height: 1.1;
   text-transform: uppercase;
@@ -245,6 +245,22 @@
   }
 }
 
+@media (max-width: 1536px) {
+  .first-fight-intro {
+    margin-bottom: 60px;
+  }
+
+  .first-fight-description {
+    max-width: 700px;
+  }
+
+  .first-fight-button {
+    min-height: auto;
+    font-size: 20px;
+    width: 460px;
+  }
+}
+
 @media (max-width: 1199px) {
   .first-fight-title {
     margin-right: 0;
@@ -253,12 +269,6 @@
   .first-fight-description {
     margin-left: 0;
     text-align: center;
-  }
-
-  .first-fight-button {
-    min-height: auto;
-    font-size: 20px;
-    width: 460px;
   }
 }
 

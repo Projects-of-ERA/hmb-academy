@@ -260,6 +260,22 @@
   transform: translateX(6px);
 }
 
+@media (max-width: 1536px) {
+  .find-academy-tab {
+    width: 280px;
+  }
+}
+
+@media (max-width: 1199px) {
+  .find-academy-tabs {
+    height: 65px;
+  }
+
+  .find-academy-tab {
+    width: 220px;
+  }
+}
+
 /* TABLET */
 @media (max-width: 1024px) {
   .find-academy {

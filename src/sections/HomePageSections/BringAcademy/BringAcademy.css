@@ -19,6 +19,7 @@
   width: 100%;
   height: 100%;
   max-height: 880px;
+  min-height: 840px;
   overflow: hidden;
 }
 
@@ -44,9 +45,8 @@
   font-weight: 700;
   line-height: 0.9;
   text-transform: uppercase;
-  letter-spacing: 2%;
-
-  transform: translateX(-120px) scaleY(1.25);
+  letter-spacing: 3%;
+  transform: translateX(-21%) scaleY(1.25);
 }
 
 .bring-academy-title span {
@@ -85,7 +85,7 @@
 .bring-academy-text p {
   color: var(--color-lightest-gray);
   font-family: var(--font-primary);
-  font-size: 24px;
+  font-size: clamp(18px, 1.25vw, 24px);
   font-weight: 400;
   line-height: 1.4;
   white-space: pre-line;
@@ -125,18 +125,37 @@
   transform: translateX(6px);
 }
 
+@media (max-width: 1780px) {
+  .bring-academy-title {
+    transform: translateX(-22%) scaleY(1.25);
+  }
+}
+
 @media (max-width: 1536px) {
+  .bring-academy-container {
+    column-gap: 50px;
+  }
+
+  .bring-academy-title {
+    transform: translateX(-21%) scaleY(1.25);
+  }
+
   .bring-academy-content {
     gap: 40px;
     justify-content: center;
+  }
+
+  .bring-academy-image {
+    min-height: auto;
   }
 
   .bring-academy-text {
     gap: 40px;
   }
 
-  .bring-academy-text p {
-    font-size: 18px;
+  .bring-academy-button {
+    min-height: auto;
+    font-size: 20px;
   }
 }
 
@@ -193,13 +212,6 @@
 
   .bring-academy-text p {
     font-size: 18px;
-  }
-}
-
-@media (max-width: 1199px) {
-  .bring-academy-button {
-    min-height: auto;
-    font-size: 20px;
   }
 }
 
