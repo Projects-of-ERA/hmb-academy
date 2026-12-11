@@ -2,7 +2,7 @@ import { useState } from 'react';
 
 import './FindAcademy.css';
 
-type Country = 'italy' | 'france';
+type Country = 'italy' | 'switzerland' | 'france';
 
 type Academy = {
   id: string;
@@ -37,6 +37,18 @@ const academies: Record<Country, Academy[]> = {
       href: '#genoa',
     },
   ],
+  switzerland: [
+    {
+      id: 'lausanne',
+      name: 'Lausanne',
+      location: '01',
+      subtitle: 'Where Swiss Strength Meets Medieval Combat',
+      description:
+        'Discover the world of medieval battles in the heart of Switzerland. Train with fellow fighters, develop your skills and take your first steps towards competitive armoured combat.',
+      logo: '/images/HomePage/academy/logos/florence.svg',
+      href: '#lausanne',
+    },
+  ],
   france: [
     {
       id: 'burgundy',
@@ -63,6 +75,7 @@ const academies: Record<Country, Academy[]> = {
 
 const countries: { id: Country; label: string }[] = [
   { id: 'italy', label: 'Italy' },
+  { id: 'switzerland', label: 'Switzerland' },
   { id: 'france', label: 'France' },
 ];
 
@@ -120,7 +133,8 @@ export function FindAcademy() {
 
               <div className="find-academy-content">
                 <span className="find-academy-counter">
-                  {academy.location} <span>/ 02</span>
+                  {academy.location}{' '}
+                  <span>/ {String(currentAcademies.length).padStart(2, '0')}</span>
                 </span>
 
                 <div className="find-academy-info">
