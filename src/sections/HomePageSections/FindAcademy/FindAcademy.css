@@ -84,13 +84,10 @@
   position: absolute;
   top: 0px;
   left: 100%;
-
   width: 70px;
   height: 101%;
-
   background-color: transparent;
-  clip-path: polygon(0 0, 100% 100%, 0 100%);
-
+  clip-path: polygon(0 0, 98% 100%, 0 100%);
   transition: background-color 0.3s ease;
   pointer-events: none;
 }
@@ -106,13 +103,10 @@
   position: absolute;
   top: -2px;
   left: 99.3%;
-
   width: 70px;
   height: 103%;
-
   background-color: var(--color-white);
   clip-path: polygon(0 0, 3px 0, 100% 100%, calc(100% - 3px) 100%);
-
   pointer-events: none;
 }
 
