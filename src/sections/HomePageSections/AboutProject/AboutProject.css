@@ -122,7 +122,8 @@
   }
 
   .about-project-description {
-    max-width: 700px;
+    max-width: 720px;
+    font-size: 20px;
   }
 
   .about-project-button {

@@ -142,6 +142,7 @@
   .bring-academy-content {
     gap: 40px;
     justify-content: center;
+    width: 53%;
   }
 
   .bring-academy-image {
@@ -150,6 +151,10 @@
 
   .bring-academy-text {
     gap: 40px;
+  }
+
+  .bring-academy-text p {
+    font-size: 20px;
   }
 
   .bring-academy-button {

@@ -250,8 +250,14 @@
     margin-bottom: 60px;
   }
 
+  .first-fight-title {
+    margin-right: 17rem;
+  }
+
   .first-fight-description {
-    max-width: 700px;
+    max-width: 860px;
+    font-size: 20px;
+    margin-left: 20rem;
   }
 
   .first-fight-button {

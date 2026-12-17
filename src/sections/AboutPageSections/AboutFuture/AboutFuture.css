@@ -1,0 +1,240 @@
+.about-future {
+  width: 100%;
+  color: var(--color-white);
+}
+
+/* TOP — SUPPORTED BY MAGNA CARTA */
+.about-future-support {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+
+  width: 100%;
+  aspect-ratio: 1920 / 860;
+
+  background-image: url('/images/AboutPage/future/support-background.png');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+
+  color: var(--color-dark-gray);
+}
+
+.about-future-support-content {
+  grid-column: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 40px;
+  min-width: 0;
+  padding: 60px 40px;
+}
+
+/* TITLES */
+.about-future-title {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: clamp(48px, 4.25vw, 82px);
+  font-weight: 700;
+  line-height: 0.95;
+  text-transform: uppercase;
+}
+
+.about-future-title span {
+  display: block;
+}
+
+/* DESCRIPTION */
+.about-future-description {
+  max-width: 800px;
+  margin: 0;
+  font-family: var(--font-primary);
+  font-size: clamp(16px, 1.25vw, 24px);
+  font-weight: 400;
+  line-height: 1.35;
+}
+
+.about-future-description strong {
+  font-weight: 700;
+}
+
+/* SLOGANS */
+.about-future-slogan {
+  position: relative;
+  margin: 0;
+  padding-left: 18px;
+
+  font-family: var(--font-heading);
+  font-size: clamp(24px, 2.3vw, 44px);
+  font-weight: 700;
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+.about-future-slogan span {
+  display: block;
+}
+
+.about-future-slogan::before {
+  content: '';
+  position: absolute;
+  top: 6px;
+  bottom: 6px;
+  left: 0;
+  width: 5px;
+  background-color: var(--color-red);
+}
+
+/* BOTTOM */
+.about-future-bottom {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  min-height: clamp(550px, 38vw, 730px);
+}
+
+/* LEFT IMAGE WITH CONTENT */
+.about-future-goals {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  min-width: 0;
+  padding: 60px 40px;
+
+  background-image: url('/images/AboutPage/future/goals-background.png');
+
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.about-future-goals-content {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 30px;
+  width: 100%;
+}
+
+.about-future-goals .about-future-description {
+  max-width: 780px;
+}
+
+/* BOTTOM SLOGAN */
+.about-future-goals .about-future-slogan {
+  margin-top: 20px;
+}
+
+/* RIGHT IMAGE */
+.about-future-image {
+  position: relative;
+  min-width: 0;
+  overflow: hidden;
+  background-color: var(--color-black);
+}
+
+.about-future-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  filter: grayscale(1);
+}
+
+/* LAPTOP */
+@media (max-width: 1536px) {
+  .about-future-support-content,
+  .about-future-goals {
+    padding: 40px;
+  }
+
+  .about-future-description {
+    font-size: 20px;
+    max-width: 660px;
+  }
+
+  .about-future-goals .about-future-description {
+    max-width: 650px;
+  }
+
+  .about-future-support-content {
+    gap: 30px;
+  }
+
+  .about-future-goals-content {
+    gap: 24px;
+  }
+}
+
+/* TABLET */
+@media (max-width: 1023px) {
+  .about-future-support {
+    grid-template-columns: 1fr 1fr;
+    min-height: 600px;
+  }
+
+  .about-future-support-content,
+  .about-future-goals {
+    padding: 40px 16px;
+  }
+
+  .about-future-title {
+    font-size: clamp(40px, 5vw, 64px);
+  }
+
+  .about-future-description {
+    font-size: 16px;
+    line-height: 1.5;
+  }
+
+  .about-future-slogan {
+    font-size: 24px;
+  }
+
+  .about-future-bottom {
+    min-height: 550px;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 767px) {
+  .about-future-support {
+    display: flex;
+    align-items: flex-end;
+    min-height: 700px;
+    background-position: 35% center;
+  }
+
+  .about-future-support-content {
+    width: 100%;
+    padding: 60px 16px;
+    gap: 24px;
+  }
+
+  .about-future-bottom {
+    grid-template-columns: 1fr;
+    min-height: 0;
+  }
+
+  .about-future-goals {
+    min-height: 550px;
+    padding: 60px 16px;
+  }
+
+  .about-future-title {
+    font-size: clamp(38px, 9vw, 60px);
+  }
+
+  .about-future-goals-content {
+    gap: 24px;
+  }
+
+  .about-future-slogan {
+    font-size: clamp(22px, 5vw, 30px);
+  }
+
+  .about-future-image {
+    height: 440px;
+  }
+}

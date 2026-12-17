@@ -1,4 +1,5 @@
 import { useState, type CSSProperties } from 'react';
+import { Link, NavLink } from 'react-router-dom';
 
 import './Header.css';
 
@@ -7,10 +8,11 @@ type Language = 'en' | 'fr' | 'it';
 const initialLanguages: Language[] = ['en', 'fr', 'it'];
 
 const navigation = [
-  { label: 'About', href: '#about' },
-  { label: 'Academies Cup', href: '#academies-cup' },
-  { label: 'Contacts', href: '#contacts' },
-  { label: 'FAQ', href: '#faq' },
+  { label: 'About', href: '/about' },
+  { label: 'what is HMB', href: '/what-is-hmb' },
+  { label: 'Academies Cup', href: '/academies-cup' },
+  { label: 'Contacts', href: '/contacts' },
+  { label: 'FAQ', href: '/faq' },
 ];
 
 export function Header() {
@@ -35,22 +37,22 @@ export function Header() {
   return (
     <header className="header">
       <div className="header-inner mx-auto w-full px-4 lg:px-10">
-        <a href="/" className="header-logo" aria-label="HMB Academy Home">
+        <Link to="/" className="header-logo" aria-label="HMB Academy Home">
           <img src="/images/Header/logo.svg" alt="HMB Academy" />
-        </a>
+        </Link>
 
         <nav
           id="header-navigation"
           className={`header-nav ${isMenuOpen ? 'is-open' : ''}`}
           aria-label="Main navigation">
           {navigation.map((item) => (
-            <a
+            <NavLink
               key={item.label}
-              href={item.href}
-              className="header-link"
+              to={item.href}
+              className={({ isActive }) => `header-link ${isActive ? 'is-active' : ''}`}
               onClick={() => setIsMenuOpen(false)}>
               {item.label}
-            </a>
+            </NavLink>
           ))}
         </nav>
 
