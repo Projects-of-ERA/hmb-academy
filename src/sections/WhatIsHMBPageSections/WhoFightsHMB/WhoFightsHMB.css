@@ -1,0 +1,189 @@
+.who-fights-hmb {
+  width: 100%;
+  background-color: var(--color-black);
+  color: var(--color-white);
+}
+
+/* CONTAINER */
+.who-fights-hmb-container {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+}
+
+/* IMAGE */
+.who-fights-hmb-image {
+  min-width: 0;
+  overflow: hidden;
+}
+
+.who-fights-hmb-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* CONTENT */
+.who-fights-hmb-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 40px;
+  min-width: 0;
+  padding: 60px;
+}
+
+/* TITLE */
+.who-fights-hmb-title {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: clamp(64px, 7.3vw, 142px);
+  font-weight: 700;
+  line-height: 0.9;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+.who-fights-hmb-title span {
+  display: block;
+}
+
+.who-fights-hmb-outline {
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  -webkit-text-stroke: 1px var(--color-white);
+}
+
+/* DESCRIPTION */
+.who-fights-hmb-description {
+  width: 100%;
+  max-width: 750px;
+  margin: 0;
+  color: var(--color-lightest-gray);
+  font-family: var(--font-primary);
+  font-size: clamp(16px, 1.25vw, 24px);
+  font-weight: 400;
+  line-height: 1.35;
+}
+
+/* BUTTON */
+.who-fights-hmb-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  width: 580px;
+  max-width: 100%;
+  min-height: 80px;
+  padding: 20px 24px;
+  margin-top: 40px;
+
+  background-color: var(--color-red);
+  color: var(--color-white);
+
+  font-family: var(--font-primary);
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 28px;
+  letter-spacing: 0.05em;
+
+  transition: background-color 0.3s ease;
+}
+
+.who-fights-hmb-button img {
+  width: 28px;
+  height: auto;
+  flex-shrink: 0;
+  transition: transform 0.3s ease;
+}
+
+.who-fights-hmb-button:hover {
+  background-color: #a80d26;
+}
+
+.who-fights-hmb-button:hover img {
+  transform: translateX(6px);
+}
+
+/* LAPTOP */
+@media (max-width: 1536px) {
+  .who-fights-hmb-content {
+    gap: 30px;
+  }
+
+  .who-fights-hmb-description {
+    font-size: 20px;
+    max-width: 640px;
+  }
+
+  .who-fights-hmb-button {
+    width: 480px;
+    min-height: auto;
+    margin-top: 20px;
+    font-size: 20px;
+  }
+}
+
+/* TABLET */
+@media (max-width: 1023px) {
+  .who-fights-hmb-content {
+    padding: 40px 16px;
+    gap: 24px;
+  }
+
+  .who-fights-hmb-title {
+    font-size: clamp(42px, 6vw, 70px);
+  }
+
+  .who-fights-hmb-description {
+    font-size: 16px;
+    line-height: 1.5;
+  }
+
+  .who-fights-hmb-button {
+    margin-top: 10px;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 767px) {
+  .who-fights-hmb-container {
+    grid-template-columns: 1fr;
+  }
+
+  .who-fights-hmb-image img {
+    width: 100%;
+    height: auto;
+  }
+
+  .who-fights-hmb-content {
+    padding: 60px 16px;
+    gap: 30px;
+  }
+
+  .who-fights-hmb-title {
+    font-size: clamp(42px, 9vw, 70px);
+    line-height: 0.95;
+  }
+
+  .who-fights-hmb-description {
+    font-size: 16px;
+  }
+
+  .who-fights-hmb-button {
+    width: 100%;
+    min-height: 64px;
+    margin-top: 10px;
+    gap: 12px;
+    padding: 16px;
+    font-size: 16px;
+    line-height: 22px;
+  }
+
+  .who-fights-hmb-button img {
+    width: 22px;
+  }
+}

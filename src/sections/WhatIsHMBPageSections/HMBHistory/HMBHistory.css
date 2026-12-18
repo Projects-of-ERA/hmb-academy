@@ -1,0 +1,227 @@
+.hmb-history {
+  width: 100%;
+  background-color: var(--color-black);
+  color: var(--color-white);
+}
+
+/* CONTAINER */
+.hmb-history-container {
+  display: flex;
+  flex-direction: column;
+  padding-top: 60px;
+  padding-bottom: 50px;
+}
+
+/* TITLE */
+.hmb-history-title {
+  margin-bottom: 60px;
+
+  font-family: var(--font-heading);
+  font-size: clamp(64px, 7.3vw, 142px);
+  font-weight: 700;
+  line-height: 0.9;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.hmb-history-title span {
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  -webkit-text-stroke: 1px var(--color-white);
+}
+
+/* HISTORY GRID */
+.hmb-history-list {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 30px;
+  width: 100%;
+}
+
+/* ITEM */
+.hmb-history-item {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+/* YEAR + ARROW */
+.hmb-history-item-heading {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  min-height: 70px;
+  padding-bottom: 18px;
+  margin-bottom: 24px;
+
+  border-bottom: 3px solid var(--color-white);
+}
+
+.hmb-history-year {
+  margin: 0;
+  flex-shrink: 0;
+
+  font-family: var(--font-heading);
+  font-size: clamp(24px, 2.3vw, 44px);
+  font-weight: 700;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.hmb-history-item-heading img {
+  display: block;
+  width: 50px;
+  height: auto;
+  flex-shrink: 0;
+}
+
+/* DESCRIPTION */
+.hmb-history-description {
+  margin: 0;
+  color: var(--color-lightest-gray);
+  max-width: 400px;
+  font-family: var(--font-primary);
+  font-size: clamp(16px, 1.25vw, 24px);
+  font-weight: 400;
+  line-height: 1.35;
+}
+
+.hmb-history-description strong {
+  color: var(--color-white);
+  font-weight: 700;
+}
+
+/* BOTTOM SLOGAN */
+.hmb-history-slogan {
+  position: relative;
+  align-self: flex-end;
+  width: max-content;
+  max-width: 100%;
+  margin: 70px 70px 0 0;
+  padding-left: 18px;
+  font-family: var(--font-heading);
+  font-size: clamp(24px, 2.3vw, 44px);
+  font-weight: 700;
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+.hmb-history-slogan span {
+  color: var(--color-red);
+}
+
+.hmb-history-slogan::before {
+  content: '';
+  position: absolute;
+  top: 6px;
+  bottom: 6px;
+  left: 0;
+  width: 5px;
+  background-color: var(--color-red);
+}
+
+/* LAPTOP */
+@media (max-width: 1536px) {
+  .hmb-history-container {
+    padding-bottom: 40px;
+  }
+
+  .hmb-history-list {
+    gap: 24px;
+  }
+
+  .hmb-history-title {
+    margin-bottom: 40px;
+  }
+
+  .hmb-history-item-heading {
+    gap: 20px;
+  }
+
+  .hmb-history-item-heading img {
+    width: 40px;
+  }
+
+  .hmb-history-description {
+    font-size: 20px;
+    max-width: 325px;
+  }
+
+  .hmb-history-slogan {
+    margin-top: 40px;
+    margin-right: 40px;
+  }
+}
+
+/* TABLET */
+@media (max-width: 1023px) {
+  .hmb-history-container {
+    padding-top: 70px;
+    padding-bottom: 60px;
+  }
+
+  .hmb-history-title {
+    font-size: clamp(48px, 7vw, 90px);
+    white-space: normal;
+    margin-bottom: 50px;
+  }
+
+  .hmb-history-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 50px 30px;
+  }
+
+  .hmb-history-description {
+    font-size: 16px;
+  }
+
+  .hmb-history-slogan {
+    margin-top: 70px;
+    margin-right: 0;
+    font-size: clamp(22px, 3vw, 30px);
+  }
+}
+
+/* MOBILE */
+@media (max-width: 767px) {
+  .hmb-history-container {
+    padding-top: 60px;
+    padding-bottom: 60px;
+  }
+
+  .hmb-history-title {
+    font-size: clamp(42px, 9vw, 70px);
+    margin-bottom: 40px;
+  }
+
+  .hmb-history-list {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .hmb-history-item-heading {
+    min-height: 0;
+    padding-bottom: 14px;
+    margin-bottom: 20px;
+  }
+
+  .hmb-history-item-heading img {
+    width: 36px;
+  }
+
+  .hmb-history-description {
+    line-height: 1.5;
+  }
+
+  .hmb-history-slogan {
+    align-self: flex-start;
+    margin-top: 60px;
+    padding-left: 12px;
+    font-size: clamp(22px, 5vw, 30px);
+  }
+
+  .hmb-history-slogan::before {
+    width: 4px;
+  }
+}

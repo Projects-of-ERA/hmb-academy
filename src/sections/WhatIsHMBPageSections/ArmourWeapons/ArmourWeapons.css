@@ -1,0 +1,173 @@
+.armour-weapons {
+  width: 100%;
+  background-image: url('/images/WhatIsHMBPage/armour-weapons/background.png');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  color: var(--color-white);
+}
+
+/* CONTAINER */
+.armour-weapons-container {
+  display: grid;
+  grid-template-columns: 33% minmax(0, 1fr);
+  align-items: center;
+  /* column-gap: 60px; */
+  /* min-height: clamp(600px, 44vw, 850px); */
+  padding-top: 75px;
+  padding-bottom: 75px;
+}
+
+/* IMAGE */
+.armour-weapons-image {
+  width: 100%;
+  aspect-ratio: 0.85;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.armour-weapons-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* CONTENT */
+.armour-weapons-content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 40px;
+  min-width: 0;
+}
+
+/* TITLE */
+.armour-weapons-title {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: clamp(64px, 7.3vw, 142px);
+  font-weight: 700;
+  line-height: 0.9;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  white-space: nowrap;
+
+  transform: translateX(-17%);
+}
+
+.armour-weapons-title span {
+  display: block;
+}
+
+/* DESCRIPTION */
+.armour-weapons-text {
+  display: flex;
+  flex-direction: column;
+  align-self: center;
+  gap: 40px;
+  width: 100%;
+  max-width: 875px;
+}
+
+.armour-weapons-text p {
+  margin: 0;
+  color: var(--color-lightest-gray);
+  font-family: var(--font-primary);
+  font-size: clamp(16px, 1.25vw, 24px);
+  font-weight: 400;
+  line-height: 1.35;
+}
+
+.armour-weapons-text strong {
+  color: var(--color-white);
+  font-weight: 700;
+}
+
+/* LAPTOP */
+@media (max-width: 1536px) {
+  .armour-weapons-container {
+    column-gap: 40px;
+    padding-top: 60px;
+    padding-bottom: 60px;
+  }
+
+  .armour-weapons-content {
+    gap: 30px;
+  }
+
+  .armour-weapons-title {
+    transform: translateX(-23%);
+  }
+
+  .armour-weapons-text {
+    gap: 30px;
+    max-width: 730px;
+  }
+
+  .armour-weapons-text p {
+    font-size: 20px;
+  }
+}
+
+/* TABLET */
+@media (max-width: 1024px) {
+  .armour-weapons-container {
+    grid-template-columns: 38% minmax(0, 1fr);
+    column-gap: 24px;
+    min-height: 0;
+  }
+
+  .armour-weapons-title {
+    font-size: clamp(42px, 6vw, 70px);
+    transform: translateX(-12%);
+  }
+
+  .armour-weapons-text {
+    gap: 24px;
+  }
+
+  .armour-weapons-text p {
+    font-size: 16px;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 767px) {
+  .armour-weapons-container {
+    grid-template-columns: 1fr;
+    row-gap: 30px;
+    padding-top: 60px;
+    padding-bottom: 60px;
+  }
+
+  .armour-weapons-image {
+    width: 75%;
+    max-width: 400px;
+    aspect-ratio: 0.86;
+  }
+
+  .armour-weapons-content {
+    gap: 30px;
+  }
+
+  .armour-weapons-title {
+    font-size: clamp(42px, 9vw, 70px);
+    white-space: normal;
+    transform: none;
+  }
+
+  .armour-weapons-text {
+    gap: 24px;
+    max-width: 100%;
+  }
+
+  .armour-weapons-text p {
+    font-size: 16px;
+    line-height: 1.5;
+  }
+}
