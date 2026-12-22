@@ -4,6 +4,8 @@ import { Header } from './components/Header/Header';
 import { HomePage } from './pages/HomePage/HomePage';
 import { AboutPage } from './pages/AboutPage/AboutPage';
 import { WhatIsHMBPage } from './pages/WhatIsHMBPage/WhatIsHMBPage';
+import { AcademiesCupPage } from './pages/AcademiesCupPage/AcademiesCupPage';
+import { FAQPage } from './pages/FAQPage/FAQPage';
 
 import './App.css';
 
@@ -16,6 +18,8 @@ function App() {
         <Route path="/" element={<HomePage />} />
         <Route path="/about" element={<AboutPage />} />
         <Route path="/what-is-hmb" element={<WhatIsHMBPage />} />
+        <Route path="/academies-cup" element={<AcademiesCupPage />} />
+        <Route path="/faq" element={<FAQPage />} />
       </Routes>
     </div>
   );

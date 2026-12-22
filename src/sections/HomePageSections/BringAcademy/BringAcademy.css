@@ -84,7 +84,7 @@
 .bring-academy-text p {
   color: var(--color-lightest-gray);
   font-family: var(--font-primary);
-  font-size: clamp(18px, 1.25vw, 24px);
+  font-size: 24px;
   font-weight: 400;
   line-height: 1.4;
   white-space: pre-line;
