@@ -41,7 +41,9 @@ const formats = [
         word comes from an old French term for a tournament clash. Two teams meet in the lists, and
         each tries to take every opponent out of the fight: a fighter is eliminated as soon as any
         part of the body other than the feet touches the ground. Teams can do it with strikes,
-        grappling or clever movement. Fights range from 3v3 to 5v5, 7v7, 12v12 and more.
+        grappling or clever movement. Fights range from 3v3 to 5v5, 7v7, 12v12 and more, and in all
+        of them individual strength only takes a team so far. Coordination, tactics and the ability
+        to make quick decisions under pressure decide who stays standing.
       </>
     ),
   },

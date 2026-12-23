@@ -1,4 +1,4 @@
-.take-part {
+/* .take-part {
   position: relative;
   width: 100%;
 
@@ -8,9 +8,28 @@
   background-repeat: no-repeat;
 
   color: var(--color-dark-gray);
+} */
+.take-part {
+  position: relative;
+  width: 100%;
+  background-color: var(--color-black);
+  color: var(--color-dark-gray);
 }
 
 /* CONTAINER */
+/* .take-part-container {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+
+  width: 100%;
+  aspect-ratio: 1920 / 860;
+
+  padding-top: 80px;
+  padding-bottom: 80px;
+} */
 .take-part-container {
   position: relative;
   display: flex;
@@ -23,6 +42,21 @@
 
   padding-top: 80px;
   padding-bottom: 80px;
+
+  background-image: url('/images/AcademiesCupPage/take-part/background.png');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+
+  clip-path: shape(
+    from 0 0,
+    line to 75% 0,
+    curve to 81% 70px with 77% 0 / 79% 70px,
+    line to 100% 70px,
+    line to 100% 100%,
+    line to 0 100%,
+    close
+  );
 }
 
 /* CONTENT */
@@ -149,16 +183,14 @@
 
 /* MOBILE */
 @media (max-width: 767px) {
-  .take-part {
-    background-position: 60% center;
-  }
-
   .take-part-container {
     min-height: 650px;
     gap: 40px;
 
     padding-top: 60px;
     padding-bottom: 40px;
+    clip-path: none;
+    background-position: 60% center;
   }
 
   .take-part-content {

@@ -1,6 +1,10 @@
 .hmb-safety {
   width: 100%;
   background-color: var(--color-black);
+  background-image: url('/images/WhatIsHMBPage/safety/safety-background.png');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
   color: var(--color-white);
 }
 

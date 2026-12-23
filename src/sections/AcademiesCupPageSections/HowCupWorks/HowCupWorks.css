@@ -139,11 +139,11 @@
   }
 
   .how-cup-works-image {
-    margin-top: 70px;
+    margin-top: 80px;
   }
 
   .how-cup-works-content {
-    gap: 25px;
+    gap: 20px;
   }
 
   .how-cup-works-content > p,
@@ -154,7 +154,6 @@
 
   .how-cup-works-categories {
     gap: 20px;
-    padding-left: 30px;
   }
 }
 

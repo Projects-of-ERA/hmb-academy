@@ -48,7 +48,7 @@ export function AboutFuture() {
 
         <div className="about-future-image">
           <img
-            src="/images/AboutPage/future/helmets.png"
+            src="/images/AboutPage/future/about-future.png"
             alt="Medieval combat helmets and armour"
             loading="lazy"
           />
