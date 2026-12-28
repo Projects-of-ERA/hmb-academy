@@ -76,7 +76,7 @@
   isolation: isolate;
   width: max-content;
   max-width: 100%;
-  padding: 12px 105px 0px 24px;
+  padding: 12px 130px 0px 24px;
   color: var(--color-black);
   transform: translateY(1px) translateX(-1px);
 }
