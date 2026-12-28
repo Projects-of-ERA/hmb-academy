@@ -11,7 +11,9 @@ const formats = [
         A duel is a <strong>one-on-one fight</strong> with a fixed set of weapons: sword and shield,
         sword and buckler, longsword or poleaxe. Each clean hit scores a point, and when time runs
         out, the fighter with more points wins. Strength matters less here than precise technique,
-        timing and the stamina to stay sharp until the&nbsp;last&nbsp;second.
+        timing and the stamina to stay sharp until the last second. The most versatile fighters also
+        compete in the triathlon, where they fight with three different weapon sets one
+        after&nbsp;another.
       </>
     ),
   },
@@ -73,10 +75,12 @@ export function HMBFormats() {
               className={`hmb-formats-card hmb-formats-card--${format.position}`}
               key={format.id}
               style={{ backgroundImage: `url(${format.image})` }}>
-              <div className="hmb-formats-content">
+              <div className="hmb-formats-body">
                 <h2 className="hmb-formats-title">{format.title}</h2>
 
-                <p className="hmb-formats-description">{format.description}</p>
+                <div className="hmb-formats-content">
+                  <p className="hmb-formats-description">{format.description}</p>
+                </div>
               </div>
             </article>
           ))}

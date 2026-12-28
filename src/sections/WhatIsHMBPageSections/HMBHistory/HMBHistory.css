@@ -12,7 +12,7 @@
   z-index: 2;
   top: -73px;
   left: 0;
-  width: 50%;
+  width: 31%;
   height: 75px;
   background-color: var(--color-black);
 
@@ -21,12 +21,11 @@
     line to 100% 0,
     line to 100% 100%,
     line to 0 100%,
-    curve to 32px 86% with 14px 100% / 23px 96%,
-    line to 92px 12%,
-    curve to 110px 0 with 101px 1% / 108px 0,
+    curve to 32px 90% with 30px 100% / 24px 100%,
+    line to 70px 18%,
+    curve to 100px 0 with 82px 0 / 100px 0,
     close
   );
-
   transform: scaleX(-1);
   pointer-events: none;
 }

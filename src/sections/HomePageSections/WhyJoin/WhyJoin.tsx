@@ -66,12 +66,12 @@ export function WhyJoin() {
             <motion.div
               className="why-join-item"
               key={benefit.number}
-              initial={{ opacity: 0, x: 180 }}
+              initial={{ opacity: 0, x: 160 }}
               whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true, amount: 0.7 }}
+              viewport={{ once: true, amount: 0.5 }}
               transition={{
-                duration: 1.8,
-                delay: Math.min(index * 0.2, 0.8),
+                duration: 2.8,
+                delay: Math.min(index * 0.4, 1),
                 ease: [0.22, 1, 0.36, 1],
               }}>
               <span className="why-join-number" aria-hidden="true">

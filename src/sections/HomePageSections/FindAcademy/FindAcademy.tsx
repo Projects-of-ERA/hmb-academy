@@ -45,7 +45,7 @@ const academies: Record<Country, Academy[]> = {
       subtitle: 'Where Swiss Strength Meets Medieval Combat',
       description:
         'Discover the world of medieval battles in the heart of Switzerland. Train with fellow fighters, develop your skills and take your first steps towards competitive armoured combat.',
-      logo: '/images/HomePage/academy/logos/florence.svg',
+      logo: '/images/HomePage/academy/logos/lausanne.svg',
       href: '#lausanne',
     },
   ],

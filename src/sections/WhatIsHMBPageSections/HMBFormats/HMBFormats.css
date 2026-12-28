@@ -36,77 +36,121 @@
   border-right: 3px solid var(--color-white);
 }
 
-/* OVERLAY */
-.hmb-formats-card::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  z-index: 0;
-  pointer-events: none;
-}
-
-/* TEXT AT BOTTOM */
+/* CONTENT POSITION */
 .hmb-formats-card--bottom {
   justify-content: flex-end;
 }
 
-/* .hmb-formats-card--bottom::before {
-  background: linear-gradient(
-    to bottom,
-    transparent 15%,
-    rgba(0, 0, 0, 0.3) 40%,
-    rgba(0, 0, 0, 0.9) 100%
-  );
-} */
-
-/* TEXT AT TOP */
 .hmb-formats-card--top {
   justify-content: flex-start;
 }
 
-/* .hmb-formats-card--top::before {
-  background: linear-gradient(
-    to bottom,
-    rgba(0, 0, 0, 0.9) 0%,
-    rgba(0, 0, 0, 0.55) 45%,
-    transparent 100%
-  );
-} */
-
-/* CONTENT */
-.hmb-formats-content {
+/* BODY */
+.hmb-formats-body {
   position: relative;
   z-index: 1;
   display: flex;
   flex-direction: column;
-  gap: 20px;
-  padding: 24px;
+  width: 100%;
+  min-width: 0;
 }
 
 /* TITLE */
 .hmb-formats-title {
+  position: relative;
+  z-index: 1;
+  width: 100%;
   margin: 0;
+  padding: 24px 24px 16px;
+
   font-family: var(--font-heading);
-  font-size: clamp(24px, 2.2vw, 44px);
+  font-size: 42px;
   font-weight: 700;
   line-height: 1.1;
   text-transform: uppercase;
 }
 
+/* WHITE CARD TITLE */
+.hmb-formats-card:nth-child(odd) .hmb-formats-title {
+  position: relative;
+  isolation: isolate;
+  width: max-content;
+  max-width: 100%;
+  padding: 12px 105px 0px 24px;
+  color: var(--color-black);
+  transform: translateY(1px) translateX(-1px);
+}
+
+/* DESCRIPTION CONTAINER */
+.hmb-formats-content {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 0 24px 24px;
+}
+
+/* WHITE CARDS — DUELS & BUHURT */
+.hmb-formats-card:nth-child(odd) .hmb-formats-content {
+  padding: 16px 24px 24px;
+}
+
 /* DESCRIPTION */
 .hmb-formats-description {
+  max-width: 400px;
   margin: 0;
+  color: var(--color-lightest-gray);
   font-family: var(--font-primary);
   font-size: 18px;
-  font-weight: 400;
   line-height: 1.35;
-  color: var(--color-lightest-gray);
-  max-width: 400px;
 }
 
 .hmb-formats-description strong {
-  font-weight: 700;
   color: var(--color-white);
+  font-weight: 700;
+}
+
+/* WHITE CARDS — DUELS & BUHURT */
+.hmb-formats-card:nth-child(odd) .hmb-formats-content {
+  background-color: var(--color-white);
+}
+
+.hmb-formats-card:nth-child(odd) .hmb-formats-description {
+  color: var(--color-dark-gray);
+}
+
+.hmb-formats-card:nth-child(odd) .hmb-formats-description strong {
+  color: var(--color-black);
+}
+
+/* WHITE DECORATIVE TITLE PLATE */
+.hmb-formats-card:nth-child(odd) .hmb-formats-title::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background-color: var(--color-white);
+
+  clip-path: shape(
+    from 0 0,
+    line to 55% 0,
+    curve to 64% 18% with 60% 0 / 62% 10%,
+    line to 72% 82%,
+    curve to 78% 100% with 74% 94% / 75% 100%,
+    line to 100% 100%,
+    line to 0 100%,
+    close
+  );
+
+  pointer-events: none;
+}
+
+/* DARK CARDS — PROFESSIONAL FIGHTS & MASS BATTLES */
+.hmb-formats-card:nth-child(even) .hmb-formats-title {
+  color: var(--color-white);
+}
+
+.hmb-formats-card:nth-child(even) .hmb-formats-content {
+  background-color: transparent;
 }
 
 /* LAPTOP */
@@ -117,17 +161,28 @@
   }
 
   .hmb-formats-card {
-    min-height: 580px;
+    min-height: 640px;
+  }
+
+  .hmb-formats-title {
+    padding: 20px 20px 12px;
+    font-size: 34px;
+  }
+
+  .hmb-formats-card:nth-child(odd) .hmb-formats-title {
+    padding: 10px 100px 0 20px;
   }
 
   .hmb-formats-content {
-    padding: 20px;
-    gap: 10px;
+    padding: 0 20px 20px;
+  }
+
+  .hmb-formats-card:nth-child(odd) .hmb-formats-content {
+    padding: 12px 20px 20px;
   }
 
   .hmb-formats-description {
-    /* font-size: 16px; */
-    max-width: 310px;
+    font-size: 16px;
   }
 }
 
@@ -152,6 +207,10 @@
   .hmb-formats-title {
     font-size: clamp(28px, 3.5vw, 40px);
   }
+
+  .hmb-formats-description {
+    max-width: 100%;
+  }
 }
 
 /* MOBILE */
@@ -167,19 +226,20 @@
 
   .hmb-formats-card {
     min-height: 550px;
-    border-right: 0 !important;
+    border-right: 0;
   }
 
   .hmb-formats-card:not(:last-child) {
     border-bottom: 2px solid var(--color-white);
   }
 
-  .hmb-formats-content {
-    padding: 20px 16px;
+  .hmb-formats-title {
+    padding: 20px 16px 12px;
+    font-size: clamp(28px, 7vw, 40px);
   }
 
-  .hmb-formats-title {
-    font-size: clamp(28px, 7vw, 40px);
+  .hmb-formats-content {
+    padding: 0 16px 20px;
   }
 
   .hmb-formats-description {

@@ -8,6 +8,7 @@
 .why-join-container {
   padding-top: 70px;
   padding-bottom: 70px;
+  overflow: hidden;
 }
 
 /* TITLE */
@@ -32,7 +33,7 @@
 .why-join-list {
   display: flex;
   flex-direction: column;
-  overflow: hidden;
+  /* overflow: hidden; */
 }
 
 /* ITEM */
@@ -73,14 +74,17 @@
   color: transparent;
   -webkit-text-fill-color: transparent;
   -webkit-text-stroke: 2px var(--color-red);
+  letter-spacing: 6%;
 }
 
 /* CONTENT */
 .why-join-content {
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  flex: 1;
+  min-width: 0;
   max-width: 775px;
+  gap: 12px;
 }
 
 .why-join-item-title {
@@ -107,6 +111,7 @@
 
   .why-join-item {
     min-height: auto;
+    max-height: none;
   }
 
   .why-join-number {

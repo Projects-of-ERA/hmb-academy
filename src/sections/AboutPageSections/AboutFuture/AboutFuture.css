@@ -19,7 +19,7 @@
   background-repeat: no-repeat;
 
   color: var(--color-dark-gray);
-  clip-path: shape(
+  /* clip-path: shape(
     from 0 0,
     line to 53% 0,
     curve to 59% 70px with 55% 0 / 57% 70px,
@@ -27,7 +27,7 @@
     line to 100% 100%,
     line to 0 100%,
     close
-  );
+  ); */
 }
 
 .about-future-support-content {
@@ -48,6 +48,7 @@
   font-weight: 700;
   line-height: 0.95;
   text-transform: uppercase;
+  letter-spacing: 3%;
 }
 
 .about-future-title span {

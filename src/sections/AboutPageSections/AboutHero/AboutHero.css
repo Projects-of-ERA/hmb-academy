@@ -27,7 +27,7 @@
   position: relative;
   z-index: 1;
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(350px, 430px);
+  grid-template-columns: minmax(0, 1fr) minmax(350px, 452px);
   grid-template-rows: 1fr auto;
   column-gap: 60px;
   width: 100%;
@@ -70,10 +70,11 @@
 .about-hero-info-title {
   margin: 0;
   font-family: var(--font-heading);
-  font-size: clamp(44px, 4.28vw, 82px);
+  font-size: clamp(44px, 4.25vw, 82px);
   font-weight: 700;
   line-height: 1;
   text-transform: uppercase;
+  letter-spacing: 3%;
 }
 
 .about-hero-info-text {
