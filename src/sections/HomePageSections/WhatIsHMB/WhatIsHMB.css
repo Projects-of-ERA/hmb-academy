@@ -44,7 +44,8 @@
   letter-spacing: 3%;
 }
 
-.what-is-hmb-title span {
+/* OUTLINED HMB — DESKTOP */
+.what-is-hmb-title .what-is-hmb-title-hmb {
   color: transparent;
   -webkit-text-fill-color: transparent;
   -webkit-text-stroke: 1px var(--color-white);
@@ -400,7 +401,7 @@
   }
 
   .what-is-hmb-description {
-    font-size: 18px;
+    font-size: 20px;
     margin-left: 0;
     max-width: 950px;
     text-align: center;
@@ -503,66 +504,225 @@
   }
 }
 
+/* TABLET */
+@media (max-width: 1023px) {
+  .what-is-hmb-title {
+    font-size: 52px;
+    margin-right: 0;
+    white-space: normal;
+    text-align: left;
+  }
+
+  .what-is-hmb-card:not(.is-active) .what-is-hmb-card-body,
+  .what-is-hmb-card:not(.is-active) .what-is-hmb-card-link {
+    opacity: 1;
+  }
+
+  .what-is-hmb-description {
+    line-height: 1.4;
+  }
+
+  .what-is-hmb-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+    border: none;
+    border-radius: 0;
+    overflow: visible;
+  }
+
+  /* REMOVE DESKTOP DECORATIONS */
+  .what-is-hmb-cards::before,
+  .what-is-hmb-card:last-child .what-is-hmb-card-inner::after,
+  .what-is-hmb-card:last-child .what-is-hmb-card-title::before,
+  .what-is-hmb-card:last-child .what-is-hmb-card-title::after {
+    display: none;
+  }
+
+  .what-is-hmb-card,
+  .what-is-hmb-card:not(:last-child) {
+    width: 100%;
+    min-height: 560px;
+    border: none;
+    border-bottom: 2px solid var(--color-white);
+    border-radius: 0;
+    overflow: hidden;
+  }
+
+  .what-is-hmb-card-inner {
+    min-height: 560px;
+    height: auto;
+  }
+
+  .what-is-hmb-card:last-child .what-is-hmb-card-title {
+    margin-right: 0;
+    border-top: 0;
+  }
+
+  .what-is-hmb-card:last-child .what-is-hmb-card-main {
+    border-right: 0;
+  }
+
+  .what-is-hmb-card-title {
+    min-height: 0;
+    padding: 14px 20px;
+    font-size: 32px;
+    border-bottom: 0;
+  }
+
+  .what-is-hmb-card-subtitle {
+    font-size: 32px;
+  }
+
+  .what-is-hmb-card-description,
+  .what-is-hmb-card-detail p {
+    font-size: 18px;
+    line-height: 1.4;
+  }
+
+  .what-is-hmb-card-detail img {
+    width: 30px;
+    height: 30px;
+  }
+}
+
 /* MOBILE */
 @media (max-width: 768px) {
   .what-is-hmb {
     min-height: auto;
+    background-image: url('/images/HomePage/what-is-hmb/background-mobile.png');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
   }
 
   .what-is-hmb-container {
-    padding-top: 70px;
-    padding-bottom: 70px;
+    padding-top: 50px;
+    padding-bottom: 60px;
   }
 
+  /* INTRO */
   .what-is-hmb-intro {
     display: flex;
     flex-direction: column;
-    gap: 24px;
-    margin-bottom: 48px;
+    align-items: stretch;
+    gap: 20px;
+    margin-bottom: 60px;
   }
 
   .what-is-hmb-title {
-    font-size: clamp(36px, 6.5vw, 52px);
-    text-align: center;
+    width: 100%;
+    margin: 0;
+    font-size: 52px;
+    line-height: 1;
+    text-align: left;
     white-space: normal;
+    transform: scaleY(1.15);
+  }
+
+  .what-is-hmb-title-first,
+  .what-is-hmb-title-second {
+    display: block;
+  }
+
+  .what-is-hmb-title .what-is-hmb-title-hmb {
+    color: var(--color-white);
+    -webkit-text-fill-color: var(--color-white);
+    -webkit-text-stroke: 0;
+  }
+
+  .what-is-hmb-card .what-is-hmb-card-title {
+    background-color: var(--color-white);
+    color: var(--color-black);
+  }
+
+  .what-is-hmb-card:not(.is-active) .what-is-hmb-card-body,
+  .what-is-hmb-card:not(.is-active) .what-is-hmb-card-link {
+    opacity: 1;
   }
 
   .what-is-hmb-description {
-    font-size: 16px;
-    line-height: 1.5;
-  }
-
-  .what-is-hmb-cards {
-    grid-template-columns: 1fr;
-    border-radius: 16px 16px 0 0;
-  }
-
-  .what-is-hmb-card,
-  .what-is-hmb-card-inner {
-    min-height: 520px;
-  }
-
-  .what-is-hmb-card-title {
-    min-height: 60px;
-    font-size: 28px;
-  }
-
-  .what-is-hmb-card-subtitle {
-    font-size: 30px;
+    width: 67%;
+    max-width: 100%;
+    align-self: flex-end;
+    margin: 0;
+    text-align: left;
+    margin-right: 5%;
+    font-size: 18px;
   }
 
   .what-is-hmb-card-description,
   .what-is-hmb-card-detail p {
     font-size: 15px;
+    line-height: 1.35;
   }
 
+  /* CARDS */
+  .what-is-hmb-cards {
+    gap: 35px;
+    border: none;
+    border-radius: 0;
+  }
+
+  .what-is-hmb-card,
+  .what-is-hmb-card:not(:last-child) {
+    min-height: 520px;
+    border: none;
+    border-bottom: 2px solid var(--color-white);
+    border-radius: 0;
+  }
+
+  .what-is-hmb-card-inner {
+    min-height: 520px;
+  }
+
+  /* CARD HEADER */
+  .what-is-hmb-card-title {
+    min-height: 0;
+    padding: 12px 20px;
+    font-size: 32px;
+    line-height: 1;
+  }
+
+  /* CARD BODY */
+  .what-is-hmb-card-body {
+    gap: 20px;
+    padding: 30px 20px;
+  }
+
+  .what-is-hmb-card-subtitle {
+    font-size: 32px;
+    line-height: 1.1;
+  }
+
+  .what-is-hmb-card-details {
+    gap: 15px;
+  }
+
+  .what-is-hmb-card-detail {
+    gap: 10px;
+  }
+
+  .what-is-hmb-card-detail img {
+    width: 30px;
+    height: 30px;
+    flex-shrink: 0;
+  }
+
+  /* LINK */
   .what-is-hmb-card-link {
+    margin: 0 20px 30px;
+    margin-top: auto;
     font-size: 18px;
   }
 }
 
-@media (max-width: 640px) {
+@media (max-width: 480px) {
   .what-is-hmb-title {
-    font-size: clamp(28px, 7.5vw, 30px);
+    font-size: 44px;
+  }
+
+  .what-is-hmb-description {
+    width: 264px;
   }
 }

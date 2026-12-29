@@ -5,19 +5,36 @@ export function AboutProject() {
     <section className="about-project" id="about">
       <div className="about-project-container mx-auto w-full px-4 lg:px-10">
         <div className="about-project-image">
-          <img
-            src="/images/HomePage/about/about-image.webp"
-            alt="Medieval fighters taking part in an armored battle"
-            loading="lazy"
-          />
+          <picture>
+            <source
+              media="(max-width: 768px)"
+              srcSet="/images/HomePage/about/about-image-mobile.webp"
+            />
+
+            <img
+              src="/images/HomePage/about/about-image.webp"
+              alt="Medieval fighters taking part in an armored battle"
+              loading="lazy"
+            />
+          </picture>
         </div>
 
         <div className="about-project-content">
           <h2 className="about-project-title">
-            <span>
-              Your <span className="about-project-outline">Knight Story</span>
+            {/* DESKTOP */}
+            <span className="about-project-title-desktop">
+              <span>
+                Your <span className="about-project-outline">Knight Story</span>
+              </span>
+              <span>Starts Here</span>
             </span>
-            <span>Starts Here</span>
+
+            {/* MOBILE */}
+            <span className="about-project-title-mobile">
+              <span>Your Knight</span>
+              <span>Story</span>
+              <span>Starts Here</span>
+            </span>
           </h2>
 
           <p className="about-project-description">

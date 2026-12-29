@@ -26,13 +26,19 @@ export function NextBattle() {
             Experience is one of the most important things in a fighter's growth, and no training
             can replace a real fight. That's why HMB Academies give their athletes the chance to
             compete at every level: from HMB Academies Cup tournaments for beginners all the way to
-            top-level Magna Carta events.
+            top-level Magna&nbsp;Carta&nbsp;events.
           </p>
         </div>
 
         <div className="next-battle-event">
           <div className="next-battle-event-image">
-            <img src={event.image} alt="HMB Academies Cup tournament poster" loading="lazy" />
+            <picture>
+              <source
+                media="(max-width: 480px)"
+                srcSet="/images/HomePage/next-battle/event-poster-mobile.webp"
+              />
+              <img src={event.image} alt="HMB Academies Cup tournament poster" loading="lazy" />
+            </picture>
           </div>
 
           <div className="next-battle-event-content">

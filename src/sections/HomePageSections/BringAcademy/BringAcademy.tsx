@@ -9,7 +9,7 @@ const paragraphs = [
 export function BringAcademy() {
   return (
     <section className="bring-academy" id="bring-academy">
-      <div className="bring-academy-container mx-auto w-full px-4 lg:px-0 lg:pr-10">
+      <div className="bring-academy-container mx-auto w-full px-4 min-[769px]:px-0 min-[769px]:pr-4 lg:pr-10">
         <div className="bring-academy-image">
           <img
             src="/images/HomePage/bring-academy/academy-image.webp"

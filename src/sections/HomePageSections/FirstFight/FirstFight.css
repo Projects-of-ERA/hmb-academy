@@ -330,7 +330,7 @@
 }
 
 /* MOBILE */
-@media (max-width: 767px) {
+@media (max-width: 768px) {
   .first-fight-container {
     padding-top: 60px;
     padding-bottom: 60px;
@@ -342,11 +342,12 @@
   }
 
   .first-fight-title {
-    font-size: clamp(36px, 8vw, 56px);
+    font-size: clamp(52px, 10vw, 82px);
+    letter-spacing: 3%;
   }
 
   .first-fight-description {
-    font-size: 16px;
+    font-size: 18px;
   }
 
   .first-fight-step {
@@ -371,5 +372,11 @@
     margin-top: 40px;
     padding: 16px;
     font-size: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .first-fight-title {
+    font-size: 62px;
   }
 }

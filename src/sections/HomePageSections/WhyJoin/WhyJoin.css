@@ -23,7 +23,20 @@
   white-space: nowrap;
 }
 
-.why-join-title span {
+/* DESKTOP / MOBILE TITLE */
+.why-join-title-desktop {
+  display: block;
+}
+
+.why-join-title-mobile {
+  display: none;
+}
+
+.why-join-title-mobile > span {
+  display: block;
+}
+
+.why-join-title-desktop > span {
   color: transparent;
   -webkit-text-fill-color: transparent;
   -webkit-text-stroke: 2px var(--color-white);
@@ -142,7 +155,7 @@
   }
 
   .why-join-title {
-    font-size: clamp(42px, 6vw, 72px);
+    font-size: 64px;
     white-space: normal;
     margin-bottom: 60px;
   }
@@ -156,40 +169,93 @@
   }
 }
 
-/* MOBILE */
-@media (max-width: 767px) {
+/* TABLET / MOBILE */
+@media (max-width: 768px) {
+  .why-join {
+    max-height: none;
+  }
+
   .why-join-container {
-    padding-top: 60px;
-    padding-bottom: 60px;
+    padding-top: 50px;
+    padding-bottom: 50px;
   }
 
+  /* TITLE */
   .why-join-title {
-    font-size: clamp(36px, 9vw, 60px);
-    margin-bottom: 40px;
+    margin: 0 0 40px;
+    font-size: clamp(52px, 10vw, 82px);
+    line-height: 0.95;
+    text-align: left;
+    white-space: normal;
   }
 
+  .why-join-title-desktop {
+    display: none;
+  }
+
+  .why-join-title-mobile {
+    display: block;
+  }
+
+  .why-join-title-mobile > span {
+    display: block;
+    color: var(--color-white);
+    -webkit-text-fill-color: var(--color-white);
+    -webkit-text-stroke: 0;
+  }
+
+  /* ITEMS */
   .why-join-item {
     align-items: flex-start;
-    gap: 16px;
+    gap: 20px;
     min-height: auto;
     padding: 24px 0;
   }
 
-  .why-join-number {
-    font-size: 56px;
-    -webkit-text-stroke: 1px #c8102e;
+  .why-join-item:nth-child(n) {
+    padding-left: 0;
   }
 
+  /* NUMBER */
+  .why-join-number {
+    font-size: 80px;
+    -webkit-text-stroke: 2px var(--color-red);
+  }
+
+  /* CONTENT */
   .why-join-content {
     gap: 10px;
   }
 
   .why-join-item-title {
-    font-size: 22px;
+    font-size: 32px;
+    line-height: 1.1;
+    letter-spacing: 3%;
   }
 
   .why-join-description {
-    font-size: 14px;
+    font-size: 15px;
     line-height: 1.5;
+  }
+}
+
+/* SMALL MOBILE */
+@media (max-width: 480px) {
+  .why-join-title {
+    font-size: 62px;
+  }
+
+  .why-join-number {
+    font-size: 72px;
+    transform: scaleY(1.1);
+  }
+
+  .why-join-item-title {
+    font-size: 32px;
+    max-width: 275px;
+  }
+
+  .why-join-description {
+    font-size: 15px;
   }
 }

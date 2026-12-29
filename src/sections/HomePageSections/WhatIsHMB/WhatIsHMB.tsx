@@ -71,7 +71,10 @@ export function WhatIsHMB() {
       <div className="what-is-hmb-container mx-auto w-full px-4 lg:px-10">
         <div className="what-is-hmb-intro">
           <h2 className="what-is-hmb-title">
-            What Does <span>HMB</span> Stand For?
+            <span className="what-is-hmb-title-first">What Does </span>
+            <span className="what-is-hmb-title-second">
+              <span className="what-is-hmb-title-hmb">HMB</span> Stand For?
+            </span>
           </h2>
 
           <p className="what-is-hmb-description">

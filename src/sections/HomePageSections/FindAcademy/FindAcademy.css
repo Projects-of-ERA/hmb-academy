@@ -24,10 +24,24 @@
   text-transform: uppercase;
 }
 
-.find-academy-title span {
+.find-academy-title-desktop > span {
   color: transparent;
   -webkit-text-fill-color: transparent;
   -webkit-text-stroke: 2px var(--color-white);
+}
+
+/* HIDE MOBILE ELEMENTS ON DESKTOP */
+.find-academy-tabs.find-academy-tabs--mobile,
+.find-academy-cards.find-academy-cards--mobile {
+  display: none;
+}
+
+.find-academy-title-desktop {
+  display: block;
+}
+
+.find-academy-title-mobile {
+  display: none;
 }
 
 /* COUNTRY TABS */
@@ -259,6 +273,34 @@
   transform: translateX(6px);
 }
 
+.find-academy-mobile-arrows {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.find-academy-mobile-arrows button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.find-academy-mobile-arrows img {
+  display: block;
+  width: 20px;
+  height: auto;
+}
+
+.find-academy-arrow-prev {
+  transform: rotate(180deg);
+}
+
 @media (max-width: 1536px) {
   .find-academy-tab {
     width: 280px;
@@ -266,100 +308,350 @@
 }
 
 @media (max-width: 1199px) {
-  .find-academy-tabs {
-    height: 65px;
-  }
-
   .find-academy-tab {
     width: 220px;
   }
 }
 
 /* TABLET */
-@media (max-width: 1024px) {
+@media (max-width: 1023px) {
   .find-academy {
     min-height: auto;
   }
 
+  .find-academy-container {
+    padding-top: 60px;
+    padding-bottom: 60px;
+  }
+
+  .find-academy-card {
+    gap: 20px;
+  }
+
+  .find-academy-counter {
+    margin-bottom: 20px;
+  }
+
   .find-academy-title {
-    font-size: clamp(48px, 6vw, 80px);
+    font-size: 64px;
+    margin-bottom: 40px;
+  }
+
+  .find-academy-info {
+    gap: 15px;
   }
 
   .find-academy-tab {
-    width: 220px;
-    height: 65px;
-    font-size: 30px;
+    width: 200px;
+    /* height: 65px; */
+    font-size: 24px;
   }
 
-  .find-academy-tabs {
+  /* .find-academy-tabs {
     height: 65px;
-  }
+  } */
 
-  .find-academy-tab::after,
+  /* .find-academy-tab::after,
   .find-academy-tab:last-child:not(.is-active)::before {
     width: 45px;
-  }
+  } */
 
   .find-academy-card {
     grid-template-columns: 1fr;
   }
 
   .find-academy-image {
-    height: 260px;
+    height: 320px;
     min-height: 0;
   }
 }
 
-/* MOBILE */
-@media (max-width: 767px) {
+/* TABLET / MOBILE */
+@media (max-width: 768px) {
+  .find-academy {
+    background-image: url('/images/HomePage/academy/background-mobile.webp');
+    background-position: center;
+    background-size: cover;
+  }
+
   .find-academy-container {
-    padding-top: 60px;
-    padding-bottom: 60px;
+    padding-top: 20px;
+    padding-bottom: 50px;
   }
 
+  /* TITLE */
   .find-academy-title {
-    margin-bottom: 50px;
-    font-size: clamp(36px, 8vw, 56px);
+    max-width: 100%;
+    margin: 0 0 40px;
+    font-size: clamp(52px, 10vw, 82px);
+    line-height: 0.95;
+    text-align: left;
+    letter-spacing: 3%;
   }
 
-  .find-academy-tabs {
+  .find-academy-title > .find-academy-title-desktop {
+    display: none;
+  }
+
+  .find-academy-title > .find-academy-title-mobile {
+    display: block;
+    color: var(--color-white);
+    -webkit-text-fill-color: var(--color-white);
+    -webkit-text-stroke: 0;
+  }
+
+  .find-academy-title-mobile > span {
+    display: block;
+    white-space: nowrap;
+    color: var(--color-white);
+    -webkit-text-fill-color: var(--color-white);
+    -webkit-text-stroke: 0;
+  }
+
+  /* HIDE DESKTOP ELEMENTS */
+  .find-academy-tabs.find-academy-tabs--desktop,
+  .find-academy-cards.find-academy-cards--desktop {
+    display: none;
+  }
+
+  /* SHOW MOBILE ELEMENTS */
+  .find-academy-tabs.find-academy-tabs--mobile {
+    display: flex;
+  }
+
+  .find-academy-cards.find-academy-cards--mobile {
+    display: block;
+  }
+
+  /* MOBILE TABS */
+  .find-academy-tabs--mobile {
+    display: flex;
+    align-items: stretch;
+    width: calc(55% - 24px);
     height: 54px;
   }
 
-  .find-academy-tab {
-    width: 120px;
+  .find-academy-tabs--mobile .find-academy-tab {
+    flex: 0 0 auto;
+    width: 80px;
+    min-width: 0;
     height: 54px;
-    padding: 0 16px;
+    padding: 0 20px;
+    font-size: 30px;
+    /* text-align: center; */
+    border-top: 2px solid var(--color-white);
+    letter-spacing: 2%;
+    border-right: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  /* ACTIVE TAB */
+  .find-academy-tabs--mobile .find-academy-tab.is-active {
+    flex: 1 1 auto;
+    width: auto;
+    border-left: 0;
+    justify-content: flex-start;
+  }
+
+  /* DIVIDERS */
+  .find-academy-tabs--mobile .find-academy-tab:not(:last-child) {
+    border-right: 2px solid var(--color-white);
+  }
+
+  .find-academy-tabs--mobile .find-academy-tab:last-child::before {
+    left: 100%;
+  }
+
+  /* MOBILE — REMOVE WHITE TRIANGLE */
+  .find-academy-tabs--mobile .find-academy-tab:last-child::after {
+    content: none;
+  }
+
+  /* MOBILE — DIAGONAL BORDER */
+  .find-academy-tabs--mobile .find-academy-tab:last-child::before {
+    content: '';
+    position: absolute;
+    top: -2px;
+    left: 97.5%;
+
+    width: 52px;
+    height: calc(101% + 2px);
+
+    background-color: var(--color-white);
+
+    clip-path: polygon(0 0, 3px 0, 100% 100%, calc(100% - 3px) 100%);
+
+    pointer-events: none;
+  }
+
+  /* SINGLE MOBILE CARD */
+  .find-academy-cards--mobile {
+    display: block;
+    border: 0;
+    background-color: var(--color-white);
+  }
+
+  .find-academy-cards--mobile .find-academy-card {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    width: 100%;
+    min-height: 0;
+    padding: 0;
+    background-color: var(--color-white);
+    color: var(--color-black);
+  }
+
+  /* CARD SWITCHER */
+  .find-academy-mobile-controls {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    min-height: 54px;
+    padding-top: 40px;
+    padding-bottom: 5px;
+    margin-bottom: 25px;
+    border-bottom: 2px solid black;
+    width: calc(100% - 32px);
+  }
+
+  .find-academy-mobile-controls .find-academy-counter {
+    margin: 0;
+    font-size: 18px;
+  }
+
+  .find-academy-mobile-arrows {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .find-academy-mobile-arrows button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 0;
+    background: transparent;
+    color: var(--color-black);
     font-size: 24px;
+    cursor: pointer;
   }
 
-  .find-academy-tab::after,
-  .find-academy-tab:last-child:not(.is-active)::before {
-    width: 30px;
+  /* IMAGE */
+  .find-academy-cards--mobile .find-academy-image {
+    width: calc(100% - 32px);
+    margin-inline: 16px;
+    padding: 0;
+    height: auto;
+    aspect-ratio: 1.85 / 1;
   }
 
-  .find-academy-cards {
-    grid-template-columns: 1fr;
+  .find-academy-cards--mobile .find-academy-image picture {
+    display: block;
+    width: 100%;
+    height: 100%;
   }
 
-  .find-academy-card {
-    min-height: auto;
-    padding: 16px;
+  .find-academy-cards--mobile .find-academy-photo {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
   }
 
-  .find-academy-content {
-    gap: 24px;
+  .find-academy-cards--mobile .find-academy-logo {
+    left: auto;
+    right: 16px;
+    bottom: 12px;
+    width: 90px;
+    min-height: 0;
+    max-height: 90px;
+    transform: none;
   }
 
-  .find-academy-name {
+  /* CONTENT */
+  .find-academy-cards--mobile .find-academy-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    padding: 20px 16px 24px;
+  }
+
+  .find-academy-cards--mobile .find-academy-info {
+    gap: 12px;
+    width: 100%;
+  }
+
+  .find-academy-cards--mobile .find-academy-name {
+    font-size: 32px;
+    line-height: 1.1;
+  }
+
+  .find-academy-cards--mobile .find-academy-subtitle {
+    font-size: 15px;
+  }
+
+  .find-academy-cards--mobile .find-academy-description {
+    font-size: 15px;
+    line-height: 1.4;
+  }
+
+  /* LINK */
+  .find-academy-cards--mobile .find-academy-link {
+    margin-top: 40px;
+    font-size: 20px;
+  }
+
+  .find-academy-cards--mobile .find-academy-link img {
+    width: 24px;
+    filter: invert(0);
+  }
+}
+
+/* SMALL MOBILE */
+@media (max-width: 480px) {
+  .find-academy-title {
+    font-size: 62px;
+  }
+
+  .find-academy-tabs--mobile {
+    width: calc(75% - 24px);
+  }
+
+  .find-academy-tabs--mobile .find-academy-tab {
+    font-size: 28px;
+    width: 70px;
+  }
+
+  .find-academy-cards--mobile .find-academy-name {
     font-size: 28px;
   }
 
-  .find-academy-description {
-    font-size: 16px;
+  .find-academy-cards--mobile .find-academy-image {
+    aspect-ratio: 1.75 / 1;
   }
 
-  .find-academy-link {
+  .find-academy-cards--mobile .find-academy-link {
     font-size: 18px;
+  }
+}
+
+@media (max-width: 424px) {
+  .find-academy-tabs--mobile {
+    width: calc(80% - 24px);
+  }
+}
+
+@media (max-width: 400px) {
+  .find-academy-tabs--mobile .find-academy-tab {
+    font-size: 20px;
+    width: 50px;
   }
 }

@@ -24,7 +24,7 @@ export function FirstFight() {
       <div className="first-fight-container mx-auto w-full px-4 lg:px-10">
         <div className="first-fight-intro">
           <h2 className="first-fight-title">
-            <span>From First Message</span> To First Fight
+            <span>From First Message</span> To&nbsp;First Fight
           </h2>
 
           <p className="first-fight-description">
