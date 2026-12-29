@@ -168,12 +168,20 @@ export function FindAcademy() {
   const currentAcademies = academies[activeCountry];
   const currentAcademy = currentAcademies[activeAcademy];
 
-  const mobileCountries = [
-    countries.find((country) => country.id === activeCountry)!,
-    ...countries.filter((country) => country.id !== activeCountry),
-  ];
+  const [mobileCountries, setMobileCountries] = useState(countries);
 
   const selectCountry = (country: Country) => {
+    if (country === activeCountry) return;
+
+    setMobileCountries((current) => {
+      const updated = [...current];
+      const selectedIndex = updated.findIndex((item) => item.id === country);
+
+      [updated[0], updated[selectedIndex]] = [updated[selectedIndex], updated[0]];
+
+      return updated;
+    });
+
     setActiveCountry(country);
     setActiveAcademy(0);
   };
@@ -314,21 +322,6 @@ export function FindAcademy() {
                 {currentAcademy.location}{' '}
                 <span>/ {String(currentAcademies.length).padStart(2, '0')}</span>
               </span>
-
-              {/* {currentAcademies.length > 1 && (
-                <div className="find-academy-mobile-arrows">
-                  <button
-                    type="button"
-                    onClick={() => changeAcademy(-1)}
-                    aria-label="Previous academy">
-                    <span aria-hidden="true">←</span>
-                  </button>
-
-                  <button type="button" onClick={() => changeAcademy(1)} aria-label="Next academy">
-                    <span aria-hidden="true">→</span>
-                  </button>
-                </div>
-              )} */}
               {currentAcademies.length > 1 && (
                 <div className="find-academy-mobile-arrows">
                   {activeAcademy > 0 && (
