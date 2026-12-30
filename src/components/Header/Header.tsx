@@ -1,4 +1,4 @@
-import { useState, type CSSProperties } from 'react';
+import { useEffect, useState, type CSSProperties } from 'react';
 import { Link, NavLink } from 'react-router-dom';
 
 import './Header.css';
@@ -19,6 +19,18 @@ export function Header() {
   const [languages, setLanguages] = useState<Language[]>(initialLanguages);
 
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+
+  useEffect(() => {
+    if (!isMenuOpen) return;
+
+    const previousOverflow = document.body.style.overflow;
+
+    document.body.style.overflow = 'hidden';
+
+    return () => {
+      document.body.style.overflow = previousOverflow;
+    };
+  }, [isMenuOpen]);
 
   const handleLanguageChange = (language: Language) => {
     setLanguages((current) => {
