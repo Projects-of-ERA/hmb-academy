@@ -622,11 +622,11 @@
   }
 
   .find-academy-tabs--mobile {
-    width: calc(75% - 24px);
+    width: calc(83% - 24px);
   }
 
   .find-academy-tabs--mobile .find-academy-tab {
-    font-size: 28px;
+    font-size: 20px;
     width: 70px;
   }
 
@@ -643,15 +643,14 @@
   }
 }
 
-@media (max-width: 424px) {
+/* @media (max-width: 424px) {
   .find-academy-tabs--mobile {
     width: calc(80% - 24px);
   }
-}
+} */
 
-@media (max-width: 400px) {
+@media (max-width: 424px) {
   .find-academy-tabs--mobile .find-academy-tab {
-    font-size: 20px;
     width: 50px;
   }
 }

@@ -270,7 +270,7 @@ export function FindAcademy() {
 
             const label = isActive
               ? country.id === 'switzerland'
-                ? 'Swiss'
+                ? 'Switzerland'
                 : country.label
               : country.id === 'switzerland'
                 ? 'CH'
