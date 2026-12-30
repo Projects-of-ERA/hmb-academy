@@ -1,0 +1,147 @@
+.open-academy-hero {
+  position: relative;
+  display: flex;
+  align-items: stretch;
+  width: 100%;
+  height: min(100svh, 999px);
+
+  background-image: url('/images/OpenAcademyPage/hero/hero-bg.png');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+
+  color: var(--color-white);
+}
+
+/* CONTAINER */
+.open-academy-hero-container {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+}
+
+/* CONTENT */
+.open-academy-hero-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 30px;
+  /* max-width: 760px; */
+  padding-top: 110px;
+}
+
+/* TITLE */
+.open-academy-hero-title {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: clamp(64px, 7.3vw, 142px);
+  font-weight: 700;
+  line-height: 0.9;
+  text-transform: uppercase;
+  letter-spacing: 0;
+}
+
+.open-academy-hero-title span {
+  display: block;
+  white-space: nowrap;
+}
+
+/* DESCRIPTION */
+.open-academy-hero-description {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  max-width: 650px;
+}
+
+.open-academy-hero-description p {
+  color: var(--color-lightest-gray);
+  font-family: var(--font-primary);
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+/* LAPTOP */
+@media (max-width: 1536px) {
+  /* .open-academy-hero-content {
+    max-width: 650px;
+  } */
+
+  .open-academy-hero-description {
+    max-width: 570px;
+  }
+
+  .open-academy-hero-description p {
+    font-size: 20px;
+  }
+}
+
+/* TABLET */
+@media (max-width: 1023px) {
+  .open-academy-hero-title {
+    font-size: clamp(58px, 7vw, 90px);
+  }
+
+  .open-academy-hero-content {
+    max-width: 600px;
+  }
+}
+
+/* MOBILE / SMALL TABLET */
+@media (max-width: 768px) {
+  .open-academy-hero {
+    height: auto;
+    min-height: 100svh;
+    background-position: 65% center;
+  }
+
+  .open-academy-hero-container {
+    align-items: center;
+    padding-top: 120px;
+    padding-bottom: 60px;
+  }
+
+  .open-academy-hero-content {
+    width: 100%;
+    max-width: 100%;
+    padding-top: 0;
+    gap: 30px;
+  }
+
+  .open-academy-hero-title {
+    font-size: clamp(52px, 10vw, 82px);
+    line-height: 0.95;
+  }
+
+  .open-academy-hero-description {
+    max-width: 100%;
+    gap: 24px;
+  }
+
+  .open-academy-hero-description p {
+    font-size: 18px;
+    line-height: 1.4;
+  }
+}
+
+/* SMALL MOBILE */
+@media (max-width: 480px) {
+  .open-academy-hero-title {
+    font-size: 62px;
+  }
+
+  .open-academy-hero-title span {
+    white-space: normal;
+  }
+
+  .open-academy-hero-container {
+    padding-top: 130px;
+    padding-bottom: 50px;
+  }
+
+  .open-academy-hero-content {
+    gap: 24px;
+  }
+}

@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import './BringAcademy.css';
 
 const paragraphs = [
@@ -33,10 +34,10 @@ export function BringAcademy() {
             ))}
           </div>
 
-          <a href="mailto:info@example.com" className="bring-academy-button">
-            <span>Write To Us</span>
+          <Link to="/open-an-academy" className="bring-academy-button">
+            <span>Learn more</span>
             <img src="/images/HomePage/bring-academy/arrow-right.svg" alt="" aria-hidden="true" />
-          </a>
+          </Link>
         </div>
       </div>
     </section>

@@ -281,3 +281,9 @@
     font-size: 15px;
   }
 }
+
+@media (max-width: 374px) {
+  .next-battle-title {
+    flex-direction: column;
+  }
+}

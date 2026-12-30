@@ -176,6 +176,13 @@
     opacity 0.3s ease;
 }
 
+/* MOBILE MENU — HIDDEN ON DESKTOP */
+.header-mobile-backdrop,
+.header-mobile-menu,
+.header-menu-close-icon {
+  display: none;
+}
+
 @media (max-width: 1536px) {
   .header-nav {
     gap: 4vw;
@@ -194,11 +201,12 @@
 
 /* TABLET / MOBILE */
 @media (max-width: 1100px) {
+  /* HEADER ABOVE MENU */
   .header-inner {
     display: flex;
     align-items: center;
     justify-content: space-between;
-
+    z-index: 3;
     min-height: 110px;
     padding-top: 20px;
   }
@@ -215,13 +223,6 @@
     gap: 24px;
   }
 
-  .header-menu-toggle {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 0;
-  }
-
   .header-menu-toggle span {
     width: 56px;
   }
@@ -230,24 +231,132 @@
     display: none;
   }
 
-  .header-nav {
-    position: absolute;
-    top: 100%;
-    left: 0;
-    right: 0;
-
+  /* HIDE ORIGINAL NAVIGATION */
+  .header-nav,
+  .header-nav.is-open {
     display: none;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 24px;
-
-    margin: 0;
-    padding: 30px 24px;
-    background-color: var(--color-black);
   }
 
-  .header-nav.is-open {
+  /* CLOSE BUTTON */
+  .header-menu-toggle {
     display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    position: relative;
+    z-index: 4;
+  }
+
+  .header-menu-toggle.is-active span {
+    display: none;
+  }
+
+  .header-menu-toggle.is-active .header-menu-close-icon {
+    display: block;
+  }
+
+  .header-menu-close-icon {
+    width: 26px;
+    height: 26px;
+    object-fit: contain;
+  }
+
+  /* DARKEN THE PAGE */
+  .header-mobile-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 1;
+    display: block;
+    /* width: 100%;
+    height: 100%; */
+    border: 0;
+    background-color: rgba(0, 0, 0, 0.65);
+    cursor: default;
+  }
+
+  /* MOBILE PANEL */
+  .header-mobile-menu {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: min(78svh, 760px);
+    min-height: min(580px, 100svh);
+    padding: 170px 40px 30px;
+    background-image: url('/images/Header/mobile-menu-bg.png');
+    background-position: center;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+
+    overflow-y: auto;
+  }
+
+  /* LINKS */
+  .header-mobile-nav {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 45px;
+  }
+
+  .header-mobile-link {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    color: var(--color-white);
+    font-family: var(--font-primary);
+    font-size: 22px;
+    font-weight: 400;
+    line-height: 1.2;
+    text-transform: uppercase;
+    transition: color 0.3s ease;
+  }
+
+  .header-mobile-link img {
+    height: auto;
+    flex-shrink: 0;
+    transition: filter 0.3s ease;
+  }
+
+  .header-mobile-link:hover,
+  .header-mobile-link.is-active {
+    color: var(--color-red);
+  }
+
+  .header-mobile-link:hover img,
+  .header-mobile-link.is-active img {
+    filter: brightness(0) saturate(100%) invert(19%) sepia(75%) saturate(3500%) hue-rotate(339deg)
+      brightness(90%) contrast(100%);
+  }
+
+  /* LANGUAGES */
+  .header-mobile-languages {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 180px;
+    margin-top: auto;
+  }
+
+  .header-mobile-language {
+    border: 0;
+    background: transparent;
+    color: var(--color-light-gray);
+
+    font-family: var(--font-primary);
+    font-size: 22px;
+    font-weight: 400;
+    line-height: 1.2;
+
+    transition: color 0.3s ease;
+  }
+
+  .header-mobile-language.is-active,
+  .header-mobile-language:hover {
+    color: var(--color-white);
   }
 }
 
@@ -272,6 +381,39 @@
 
   .header-menu-toggle span {
     width: 46px;
+  }
+
+  .header-mobile-menu {
+    height: min(77svh, 760px);
+    padding: 150px 24px 30px;
+  }
+
+  .header-mobile-nav {
+    gap: 50px;
+  }
+
+  .header-mobile-link {
+    font-size: 20px;
+    gap: 20px;
+  }
+
+  .header-mobile-languages {
+    gap: 100px;
+  }
+
+  .header-mobile-language {
+    font-size: 20px;
+  }
+
+  .header-menu-close-icon {
+    width: 24px;
+    height: 24px;
+  }
+}
+
+@media (max-width: 480px) {
+  .header-mobile-languages {
+    gap: 60px;
   }
 }
 

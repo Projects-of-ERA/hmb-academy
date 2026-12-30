@@ -6,6 +6,7 @@ import { AboutPage } from './pages/AboutPage/AboutPage';
 import { WhatIsHMBPage } from './pages/WhatIsHMBPage/WhatIsHMBPage';
 import { AcademiesCupPage } from './pages/AcademiesCupPage/AcademiesCupPage';
 import { FAQPage } from './pages/FAQPage/FAQPage';
+import { OpenAnAcademyPage } from './pages/OpenAnAcademyPage/OpenAnAcademyPage';
 
 import './App.css';
 
@@ -20,6 +21,7 @@ function App() {
         <Route path="/what-is-hmb" element={<WhatIsHMBPage />} />
         <Route path="/academies-cup" element={<AcademiesCupPage />} />
         <Route path="/faq" element={<FAQPage />} />
+        <Route path="/open-an-academy" element={<OpenAnAcademyPage />} />
       </Routes>
     </div>
   );
